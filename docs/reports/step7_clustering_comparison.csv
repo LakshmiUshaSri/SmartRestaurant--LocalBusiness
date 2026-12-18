@@ -1,0 +1,6 @@
+algorithm,n_clusters,noise_pct,silhouette,davies_bouldin,calinski_harabasz
+DBSCAN,43,89.35,0.4661,0.8782,253.76
+MeanShift,10,0.0,0.2273,1.3517,142.6
+KMeans,10,0.0,0.1003,2.4946,375.89
+Agglomerative,10,0.0,0.0889,2.4386,345.68
+Spectral,10,0.0,0.051,1.3393,131.0

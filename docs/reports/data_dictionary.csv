@@ -1,0 +1,34 @@
+file,field,type,description,used_in
+business,business_id,str,Unique business identifier,"join key, clustering"
+business,name,str,Business name,"EDA, display"
+business,categories,str,Comma-separated categories,"category EDA, feature engineering"
+business,city,str,City,EDA
+business,state,str,2-letter state code,EDA
+business,stars,float,Average star rating (1-5),regression target
+business,review_count,int,Number of reviews,"feature, weighting"
+business,attributes,dict/str,"Amenities JSON (parking, wifi, ...)",feature engineering
+business,hours,dict/str,Opening hours per weekday,feature engineering
+business,is_open,int (0/1),Open flag,"filtering, feature"
+business,latitude / longitude,float,Geo coordinates,"clustering, maps"
+review,review_id,str,Unique review identifier,dedup key
+review,user_id,str,Reviewer identifier,"join key, user segmentation"
+review,business_id,str,Reviewed business identifier,join key
+review,stars,int (1-5),Star rating given by user,"sentiment label, target"
+review,useful,int,Useful votes,engagement feature
+review,funny,int,Funny votes,engagement feature
+review,cool,int,Cool votes,engagement feature
+review,text,str,Review body text,"NLP, sentiment"
+review,date,str (ISO date),Review date,trend analysis
+user,user_id,str,Unique user identifier,join key
+user,review_count,int,Total reviews written,"user activity, segmentation"
+user,average_stars,float,Average stars awarded,user segmentation
+user,yelping_since,str (date),Signup date,tenure feature
+user,useful / funny / cool,int,Aggregate vote counts,engagement features
+user,compliment_* (11 cols),int,Compliment counts by type,optional features
+checkin,business_id,str,Business identifier,join key
+checkin,date,str (comma-separated timestamps),List of check-in timestamps,temporal activity
+tip,user_id,str,Tip author,join key
+tip,business_id,str,Tipped business,join key
+tip,text,str,Tip body,short-text NLP
+tip,date,str (ISO date),Tip date,trend analysis
+tip,compliment_count,int,Compliments received on tip,engagement feature

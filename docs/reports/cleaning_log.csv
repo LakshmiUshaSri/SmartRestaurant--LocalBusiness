@@ -1,0 +1,9 @@
+file,action,rows_affected
+review,drop_duplicates(review_id),0
+review,"dropna(text, stars, business_id, user_id)",0
+review,drop unparseable date,0
+business,drop_duplicates(business_id),0
+review,drop orphan business_id (not in business file),0
+review,flag reviews with user_id not in user file,0
+user,drop_duplicates(user_id),0
+tip,drop full duplicates,6

@@ -1,0 +1,6 @@
+file,grain,primary_key,foreign_keys
+review,one row per review (review_id unique),review_id,"user_id, business_id"
+business,one row per business (business_id unique),business_id,none
+user,one row per user (user_id unique),user_id,none
+checkin,"one row per business, timestamp list is aggregated",business_id,business_id
+tip,"one row per tip (user_id, business_id, date)","(user_id, business_id, date)","user_id, business_id"

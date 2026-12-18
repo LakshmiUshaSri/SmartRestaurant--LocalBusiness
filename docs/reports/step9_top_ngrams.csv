@@ -1,0 +1,71 @@
+word,count,type
+not,12330,word
+food,11162,word
+place,11124,word
+get,11073,word
+good,10229,word
+great,9613,word
+time,7798,word
+order,7093,word
+like,6960,word
+service,6882,word
+come,6545,word
+make,5908,word
+back,5551,word
+would,5338,word
+go,5214,word
+really,4998,word
+try,4858,word
+love,4462,word
+take,4265,word
+say,4084,word
+nice,3980,word
+even,3767,word
+best,3574,word
+eat,3551,word
+wait,3536,word
+well,3430,word
+look,3403,word
+staff,3330,word
+price,3272,word
+want,3263,word
+come back,1153,bigram
+highly recommend,833,bigram
+first time,777,bigram
+customer service,750,bigram
+really good,653,bigram
+ice cream,586,bigram
+food good,579,bigram
+make sure,553,bigram
+next time,546,bigram
+great place,544,bigram
+new orleans,543,bigram
+great food,528,bigram
+pretty good,512,bigram
+love place,504,bigram
+great service,503,bigram
+go back,481,bigram
+food great,469,bigram
+staff friendly,457,bigram
+feel like,440,bigram
+good food,432,bigram
+definitely come back,187,trigram
+would highly recommend,127,trigram
+would definitely recommend,109,trigram
+food great service,98,trigram
+sweet potato fry,96,trigram
+great food great,83,trigram
+make feel like,82,trigram
+great customer service,80,trigram
+food good service,72,trigram
+come back try,71,trigram
+love love love,70,trigram
+food pretty good,62,trigram
+highly recommend place,61,trigram
+give place star,61,trigram
+would come back,59,trigram
+wait come back,58,trigram
+staff super friendly,58,trigram
+back next time,56,trigram
+would definitely come,54,trigram
+great service great,53,trigram
