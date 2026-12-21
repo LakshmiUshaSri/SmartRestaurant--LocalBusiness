@@ -8,7 +8,7 @@ uvicorn app.api:app --host 0.0.0.0 --port 8000 &
 
 echo "Starting Streamlit frontend..."
 
-streamlit run app/streamlit_app.py \
+exec streamlit run app/streamlit_app.py \
     --server.address 0.0.0.0 \
     --server.port "${PORT:-8501}" \
     --server.headless true
