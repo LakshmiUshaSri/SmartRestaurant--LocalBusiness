@@ -1,2 +1,9 @@
 fastapi
+uvicorn
 streamlit
+joblib
+scikit-learn
+numpy
+pandas
+xgboost
+lightgbm
