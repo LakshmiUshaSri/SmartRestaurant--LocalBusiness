@@ -135,6 +135,14 @@ class ReviewText(BaseModel):
 # ENDPOINTS
 # ---------------------------------------------------------------
 
+@app.get("/")
+async def root():
+    return {
+        "message": "Smart Restaurant & Local Business Intelligence Platform",
+        "status": "Running",
+        "docs": "/docs"
+    }
+
 @app.get("/health")
 def health_check():
     return {
