@@ -1,4 +1,14 @@
-#!/bin/sh
+
+#!/bin/bash
 set -e
+
+echo "Starting FastAPI backend..."
+
 uvicorn app.api:app --host 0.0.0.0 --port 8000 &
-streamlit run app/ui.py --server.port=8501 --server.address=0.0.0.0 --server.headless=true
+
+echo "Starting Streamlit frontend..."
+
+streamlit run app/streamlit_app.py \
+    --server.address 0.0.0.0 \
+    --server.port "${PORT:-8501}" \
+    --server.headless true
