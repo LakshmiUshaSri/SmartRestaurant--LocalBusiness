@@ -1,0 +1,22 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Model files
+*.pkl
+*.joblib
+
+# Logs
+*.log
+
+# Environment variables
+.env
